@@ -15,7 +15,7 @@ import java.util.List;
 
 
 @Service
-public class AppUserService implements UserDetailsService {
+public class  AppUserService implements UserDetailsService {
 
     @Autowired
     private AppUserRepository appUserRepository;
